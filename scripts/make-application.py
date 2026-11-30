@@ -80,7 +80,7 @@ def to_pdf(path):
                    check=True, capture_output=True)
 
 
-def resume(out, tag, headline, summary):
+def resume(out, tag, headline, summary, grad=None):
     doc = base_doc()
     header(doc, headline)
     heading(doc, "Summary")
@@ -103,7 +103,7 @@ def resume(out, tag, headline, summary):
         bullet(doc, f"{c['name']}, {c['issuer']}, {c['year']}")
     heading(doc, "Education")
     ed = D["education"][0]
-    para(doc, f"{ed['degree']}, {ed['school']}, {ed['year']}")
+    para(doc, f"{ed['degree']}, {ed['school']}, {grad or ed['year']}")
     heading(doc, "Skills")
     for g in D["skills_short"]:
         p = para(doc, after=1)
@@ -152,9 +152,10 @@ if __name__ == "__main__":
     a.add_argument("--headline", required=True)
     a.add_argument("--summary-file")
     a.add_argument("--letter")
+    a.add_argument("--grad", help='graduation date to show, e.g. "December 2005"')
     x = a.parse_args()
     os.makedirs(x.out, exist_ok=True)
     summary = open(x.summary_file).read().strip() if x.summary_file else D["resume_summary"]
-    print(resume(x.out, x.tag, x.headline, summary))
+    print(resume(x.out, x.tag, x.headline, summary, x.grad))
     if x.letter:
         print(letter(x.out, x.tag, x.headline, x.letter))
