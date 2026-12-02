@@ -66,7 +66,7 @@ I'm a brand and creative leader who builds things, from brands and products to r
 **Entrepreneur**
 - **FAZE Apparel** (2007–2019), co-founder: acquired in 2019. 10+ retail accounts, a flagship store, and trade shows in Las Vegas, Miami, Los Angeles, and New York. Created a collab with Big Boi of Outkast.
 - **State of Flux** (2019–2024), co-founder: collaborations with Pinterest, Timbuk2, SFMOMA, Harmonic Brewing, and the Outside Lands and BreakAway music festivals. Flagship store; pop-ups in San Francisco, New York, Los Angeles, and Las Vegas. Exited in 2024.
-- **Both brands:** designed every product; led the teams (Herbert, Dec 2: don't cite team size); led manufacturing in the USA, China, and Mexico, traveling to each factory for quality and deadlines; block parties with City of San Francisco permits.
+- **Both brands:** designed every product; built and led our teams (Herbert, Dec 2: don't cite team size; say "our team," never "their team"); led manufacturing in the USA, China, and Mexico, traveling to each factory for quality and deadlines; block parties with City of San Francisco permits.
 
 **Education:** B.A., Media Studies and Communication, minor in Film, University of San Francisco. USF Certificate in Applied Agentic AI (2026). Speaks English and Spanish.
 
