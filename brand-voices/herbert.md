@@ -48,7 +48,7 @@ I'm a brand and creative leader who builds things, from brands and products to r
 ## Facts we can use (verified, from content.json)
 **Now: Fromm Institute for Lifelong Learning, University of San Francisco**
 - Assistant Director, Technology, Marketing & Creative since 2022; at Fromm since 2005, in 4 roles.
-- 3,000 students a year.
+- USF's lifelong learning institute. (Herbert, Dec 2: don't cite student counts, team size, or retail-account counts.)
 - Leads brand, marketing, communications, PR, and technology. Directs vendors and volunteers.
 - **Marketing:** built Fromm's marketing from zero; enrollment grew.
   - Farmers market outreach (Clement Street, then the Ferry Building and Fort Mason): one of our strongest sources of new students.
@@ -64,7 +64,7 @@ I'm a brand and creative leader who builds things, from brands and products to r
   - Built Frommcast, a subscription streaming platform, then moved it to YouTube as a free class library.
 
 **Entrepreneur**
-- **FAZE Apparel** (2007–2019), co-founder: acquired in 2019. 10+ retail accounts, a flagship store, and trade shows in Las Vegas, Miami, Los Angeles, and New York. Created a collab with Big Boi of Outkast.
+- **FAZE Apparel** (2007–2019), co-founder: acquired in 2019. Wholesale accounts, a flagship store, and trade shows in Las Vegas, Miami, Los Angeles, and New York. Created a collab with Big Boi of Outkast.
 - **State of Flux** (2019–2024), co-founder: collaborations with Pinterest, Timbuk2, SFMOMA, Harmonic Brewing, and the Outside Lands and BreakAway music festivals. Flagship store; pop-ups in San Francisco, New York, Los Angeles, and Las Vegas. Exited in 2024.
 - **Both brands:** designed every product; built and led our teams (Herbert, Dec 2: don't cite team size; say "our team," never "their team"); led manufacturing in the USA, China, and Mexico, traveling to each factory for quality and deadlines; block parties with City of San Francisco permits.
 
