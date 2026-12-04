@@ -12,7 +12,20 @@
     "github": "",
     "website": "https://herbert-resume.herbertgraciacom.workers.dev"
   },
-  "stats": [],
+  "stats": [
+    {
+      "value": "2x",
+      "label": "Founder, with an acquisition exit"
+    },
+    {
+      "value": "+10%",
+      "label": "Enrollment growth at Fromm, 2025–2026"
+    },
+    {
+      "value": "~1,000",
+      "label": "Media pickups for my PR releases"
+    }
+  ],
   "about": [
     "My strength is connecting brand strategy, creative thinking, and marketing with execution, from concept and product development through campaign, production, digital platforms, sales, and customer experience.",
     "My background spans brand strategy, creative direction, art direction, integrated marketing, visual storytelling, video, product development, manufacturing, sales, technology, AI, and experiential marketing. I also use AI and generative AI in campaign development, content creation, audience messaging, research, social media marketing, and creative workflows."
@@ -147,10 +160,10 @@
       ],
       "key": [
         "Creative Direction & Brand: Set one visual identity and brand voice across catalogs, print ads, email, social media, the website, and events; designed the 50th Anniversary logo and campaign.",
-        "Marketing & Growth: Built Fromm’s marketing from zero into an integrated acquisition program (Google, Meta, and LinkedIn ads; email; social media; San Francisco Chronicle and SFGATE print through Hearst Media); manage the media budget and measure results with a new-student survey and Salesforce dashboards; enrollment grew.",
-        "Field Marketing & B2B: Launched farmers-market outreach with a volunteer team, now one of our strongest sources of new students; sell Fromm courses to retirement communities.",
-        "Public Relations & Earned Media: Wrote national PR Newswire releases picked up by outlets including Yahoo Finance, AP News, and KTLA; worked with the Mayor of San Francisco’s office on the Fromm Day proclamation; Fromm also received a Certificate of Honor.",
-        "Product & Technology: Designed the website and Salesforce CRM enrollment with Stripe, moving most enrollment online; built Frommcast, a subscription streaming platform, now a free YouTube class library; manage the technology budget, on budget every year."
+        "Marketing & Growth: Built Fromm’s marketing from zero into an integrated acquisition program (Google, Meta, and LinkedIn ads; email; social media; San Francisco Chronicle and SFGATE print through Hearst Media) that grew enrollment 10% in 2025–2026; measure every channel with a new-student survey and Salesforce dashboards.",
+        "Field Marketing & B2B: Launched farmers-market outreach with a volunteer team that drove 1 in 3 new students (29 of Fall 2026’s 80+) and grew new students 15%; signed 4 retirement communities as B2B course buyers.",
+        "Public Relations & Earned Media: Earned nearly 1,000 media pickups for national PR Newswire releases, including Yahoo Finance, AP News, and KTLA; the Fromm Day release reached a potential audience of 140M+. Worked with the Mayor of San Francisco’s office on the Fromm Day proclamation; Fromm also received a Certificate of Honor.",
+        "Product & Technology: Designed the website and Salesforce CRM enrollment with Stripe, moving about 70% of enrollment online; built Frommcast from idea to 1,500+ subscribers, now a YouTube library of 200+ free classes (700+ subscribers); on budget every year."
       ],
       "since": "Fromm since 2005 · 4 roles",
       "tags": [
@@ -174,7 +187,7 @@
       "start": "2019",
       "end": "2024",
       "location": "SF Bay Area",
-      "summary": "Independent San Francisco apparel and lifestyle brand. Built and led our team and sold direct-to-consumer (DTC), e-commerce, wholesale, and B2B.",
+      "summary": "Co-founded an independent San Francisco apparel and lifestyle brand and ran it for 5 years to exit; built and led our team and sold direct-to-consumer (DTC), e-commerce, wholesale, and B2B.",
       "creative": [
         "Designed every product, logo, piece of artwork, and collaboration",
         "Led visual identity, creative direction, and art direction, and supported my business partner on marketing and PR",
@@ -192,8 +205,8 @@
         "Business Exit: Exited the company in 2024."
       ],
       "key": [
-        "Product & Manufacturing: Designed every product, from custom caps, graphic hoodies, and tees to cut-and-sew pieces; led manufacturing in the USA, China, and Mexico.",
-        "Partnerships: Led all collaborations, with Pinterest, Timbuk2, SFMOMA, Harmonic Brewing, and the Outside Lands and BreakAway music festivals, from co-branded products to events and pop-ups.",
+        "Product & Manufacturing: Designed every product, from custom caps, graphic hoodies, and tees to cut-and-sew pieces; led manufacturing across 3 countries (USA, China, and Mexico).",
+        "Partnerships: Led 6 brand collaborations, with Pinterest, Timbuk2, SFMOMA, Harmonic Brewing, and the Outside Lands and BreakAway music festivals, from co-branded products to events and pop-ups in 4 cities.",
         "Brand & Retail: Led brand identity, creative direction, photography, and e-commerce; designed our retail store and pop-up spaces; supported my business partner on marketing and PR."
       ],
       "tags": [
@@ -218,7 +231,7 @@
       "start": "2007",
       "end": "2019",
       "location": "San Francisco",
-      "summary": "Built an apparel brand from concept to acquisition, with wholesale accounts and our own store; supported my business partner on marketing.",
+      "summary": "Co-founded an apparel brand and built it over 12 years from concept to acquisition in 2019, with wholesale accounts and our own store; supported my business partner on marketing.",
       "creative": [
         "Led brand identity, creative direction, apparel design, and visual storytelling, and supported our seasonal marketing campaigns",
         "Developed apparel graphics, lookbooks, photography, video, wholesale presentations, retail creative, and marketing materials",
@@ -236,9 +249,9 @@
       ],
       "key": [
         "Design & Art Direction: Designed every product, including a collab with Big Boi of Outkast, and art-directed graphics, lookbooks, photography, and video.",
-        "Manufacturing: Led sourcing and manufacturing in the USA, China, and Mexico, traveling to each factory to hold quality and deadlines.",
+        "Manufacturing: Led sourcing and manufacturing across 3 countries (USA, China, and Mexico), traveling to each factory to hold quality and deadlines.",
         "Retail & Wholesale: Grew our wholesale distribution to retail stores; designed, built out, and opened our branded store.",
-        "Trade Shows & Events: Designed booths and led trade shows in Las Vegas, Miami, Los Angeles, and New York; ran pop-ups and block parties with City of San Francisco permits."
+        "Trade Shows & Events: Designed booths and led trade shows in 4 markets: Las Vegas, Miami, Los Angeles, and New York; ran pop-ups and block parties with City of San Francisco permits."
       ],
       "tags": [
         "Entrepreneurship",
@@ -284,9 +297,9 @@
         "name": "Marketing, Growth & B2B Sales",
         "line": "Built Fromm’s marketing from zero.",
         "points": [
-          "Go-to-market: a multi-channel acquisition program (Google, Meta, and LinkedIn ads; email; social) that grew enrollment",
-          "Field marketing: research showed our community responds to in-person outreach, so I built and lead a volunteer team at San Francisco farmers markets (Clement Street, then the Ferry Building and Fort Mason), now one of our strongest sources of new students",
-          "B2B sales and partnerships: sell Fromm courses to retirement communities so residents can attend from their own locations, with a marketing plan I built to add more",
+          "Go-to-market: a multi-channel acquisition program (Google, Meta, and LinkedIn ads; email; social) that grew enrollment 10% in 2025–2026",
+          "Field marketing: research showed our community responds to in-person outreach, so I built and lead a volunteer team at San Francisco farmers markets (Clement Street, then the Ferry Building and Fort Mason). Our new-student survey showed 29 of Fall 2026’s 80+ new students, more than 1 in 3, found us there",
+          "B2B sales and partnerships: work with 5+ retirement communities, and 4 now buy Fromm courses so residents can attend from their own locations, with a marketing plan I built to add more",
           "Media buying: the Hearst Media account (San Francisco Chronicle, SFGATE) and paid social"
         ],
         "work": [
@@ -299,8 +312,8 @@
         "name": "PR & Communications",
         "line": "Earned media at national scale.",
         "points": [
-          "Lifelong learning survey: ran the survey and wrote the release, which PR Newswire syndicated nationally to newspapers and broadcast media",
-          "Fromm Day and 50th Anniversary gala: a release picked up by outlets including Yahoo Finance, AP News, KTLA, and Morningstar; Fromm also received a Certificate of Honor",
+          "Lifelong learning survey: ran the survey and wrote the release; PR Newswire syndicated it to 505 outlets (265 newspapers, 180 broadcast media), with a potential audience of 106.7M, including 164 journalists",
+          "Fromm Day and 50th Anniversary gala: a release picked up by 493 outlets, including Yahoo Finance, AP News, KTLA, and Morningstar, with a potential audience of 140.1M and 41.5K views, and 1.7K engagements; Fromm also received a Certificate of Honor",
           "Audience growth: grew Fromm’s Facebook and Instagram following in my first year running social"
         ],
         "work": [
@@ -311,8 +324,8 @@
         "name": "Technology, Product & AI",
         "line": "I own Fromm’s technology end to end and build the products we run on.",
         "points": [
-          "Platforms: designed the Fromm website and its online enrollment in Salesforce, with Stripe payments, replacing in-person enrollment; most enrollment now happens online, and Zoom classes let students outside San Francisco attend",
-          "Product development, idea to market: built Frommcast, a subscription streaming platform for lifelong learning, then moved it to YouTube as a free class library",
+          "Platforms: designed the Fromm website and its online enrollment in Salesforce, with Stripe payments, replacing in-person enrollment; about 70% of enrollment now happens online, and Zoom classes let students outside San Francisco attend",
+          "Product development, idea to market: built Frommcast, a subscription streaming platform for lifelong learning, to 1,500+ subscribers, then moved it to YouTube (200+ free classes, 700+ subscribers)",
           "Budget and vendor management: the technology budget, on budget every year",
           "Next: an AI chatbot to help students who get stuck in enrollment, and redesigned enrollment emails",
           "Applied AI: Certificate in Applied Agentic AI (2026)"
@@ -469,9 +482,9 @@
       ],
       "challenge": "Before I took on marketing, Fromm had no marketing presence, which limited how many new older adults it could reach. Its 50th anniversary (1976–2026) also had to honor five decades of history while bringing in new members.",
       "approach": "I kept one look and voice across every channel: Fromm’s purple and gold, photos of real members, and plain, warm messages like “No grades. No exams.” That way a catalog, a newspaper ad, and the enrollment landing page read as one brand. For the 50th, I designed a bold “50” badge, paired it with archival member photos from five decades, and carried it into the gala, print, digital, and press. Outreach with retirement communities and city partners extended the reach.",
-      "outcome": "Enrollment grew, our press releases were syndicated nationally through PR Newswire, and Fromm’s Facebook and Instagram following grew in my first year running its social media. The 50th Anniversary campaign runs through 2026.",
+      "outcome": "Enrollment grew 10% in 2025–2026, our survey press release was syndicated through PR Newswire to 500+ news outlets, and our Facebook and Instagram following grew in my first year running Fromm’s social media. The 50th Anniversary campaign runs through 2026.",
       "featured": true,
-      "caption": "Marketing built from zero, across every channel",
+      "caption": "Marketing built from zero; enrollment up 10% in 2025–2026",
       "tag": "Print · Digital · Events",
       "images": [
         {
@@ -493,7 +506,7 @@
           "h": 1350
         }
       ],
-      "result": "Marketing built from zero; most enrollment now online"
+      "result": "Enrollment +10%, 2025–2026"
     },
     {
       "title": "Farmers market outreach",
@@ -502,13 +515,13 @@
         "Events"
       ],
       "year": "2026",
-      "summary": "Research showed Fromm’s community responds to in-person outreach, so I built a volunteer team to represent Fromm at San Francisco farmers markets. Our new-student survey shows the markets are one of our strongest sources of new students.",
+      "summary": "Research showed Fromm’s community responds to in-person outreach, so I built a volunteer team to represent Fromm at San Francisco farmers markets. In Fall 2026, 29 of our 80+ new students said they found us at a farmers market.",
       "caption": "A volunteer team at Clement Street, the Ferry Building, and Fort Mason",
-      "result": "Volunteer-run, measured by our new-student survey",
+      "result": "29 of 80+ new students came from the markets",
       "role": "Found the opportunity through research; built and lead the volunteer team; planned the outreach",
       "challenge": "Research showed that Fromm’s community, adults 50 and over, responds better to meeting people in person than to ads alone.",
       "approach": "I built a volunteer team to represent Fromm at San Francisco farmers markets, starting with a test at Clement Street and expanding to the Ferry Building and Fort Mason. We survey every new student on how they found us, so we can see which channels work.",
-      "outcome": "Our Fall 2026 new-student survey confirmed the markets work, so we’re expanding: more markets to grow Winter 2027 enrollment.",
+      "outcome": "The Fall 2026 session brought in 80+ new students, and our survey showed 29 of them, more than 1 in 3, found us at a farmers market. That’s part of growing enrollment from about 900 to nearly 1,000 students per session, about 10%. Next: more markets to grow Winter 2027 enrollment.",
       "images": [
         {
           "src": "/work/fromm-farmers-market.jpg",
@@ -655,7 +668,7 @@
         "Marketing"
       ],
       "year": "",
-      "summary": "A subscription streaming platform I built for Fromm, our “Netflix for lifelong learning.”",
+      "summary": "A subscription streaming platform I built for Fromm, our “Netflix for lifelong learning”: 1,500+ subscribers.",
       "role": "Built the website and system; lead its video and content",
       "tags": [
         "Digital product",
@@ -670,10 +683,10 @@
       "linkLabel": "Watch on YouTube",
       "challenge": "Give older adults a way to keep learning from home, beyond the classroom.",
       "approach": "I built the website, subscription system, and recording setup, then produced lecture videos organized by subject. Later we moved the library to YouTube.",
-      "outcome": "Frommcast built a paying subscriber base, then moved to YouTube as a free library of recorded classes and course previews.",
-      "caption": "Fromm’s “Netflix for lifelong learning”",
+      "outcome": "1,500+ subscribers on the Frommcast platform. On YouTube: 236 videos, including recorded classes and course previews, free to watch, and 700+ subscribers.",
+      "caption": "Fromm’s “Netflix for lifelong learning”: 1,500+ subscribers",
       "tag": "Video · Digital product",
-      "result": "Built from idea to launch; now a free YouTube library",
+      "result": "1,500+ subscribers · 700+ on YouTube",
       "images": [
         {
           "src": "/work/frommcast-youtube.jpg",
@@ -689,9 +702,9 @@
         "Marketing"
       ],
       "year": "2025–Present",
-      "summary": "A B2B program that brings Fromm’s courses to retirement communities, so residents can attend classes from their own locations. Communities buy courses for their residents, and I built the marketing plan to keep adding more.",
+      "summary": "A B2B program that brings Fromm’s courses to retirement communities, so residents can attend classes from their own locations. I work with 5+ communities; 4 now buy courses, and I built the marketing plan to keep adding more.",
       "caption": "Fromm courses sold to retirement communities, streamed to residents",
-      "result": "Courses sold B2B to retirement communities",
+      "result": "4 communities signed",
       "role": "Built the offer and the marketing plan; sell to and manage the partner communities"
     },
     {
@@ -732,13 +745,13 @@
         "Design"
       ],
       "year": "2022–Present",
-      "summary": "I replaced in-person enrollment with an online enrollment platform I designed, running in Salesforce with Stripe and CashNet payments. Most enrollment now happens online.",
+      "summary": "I replaced in-person enrollment with an online enrollment platform I designed, running in Salesforce with Stripe and CashNet payments. About 70% of enrollment now happens online.",
       "tags": [
         "Salesforce",
         "Stripe",
         "CashNet"
       ],
-      "caption": "Online enrollment I designed in Salesforce",
+      "caption": "Online enrollment I designed in Salesforce: about 70% of enrollment now online",
       "result": "Salesforce + Stripe · replaced in-person sign-up",
       "images": [
         {
@@ -763,7 +776,7 @@
       "role": "Designed the site and the enrollment flow; manage the outside engineers and vendors; connected the payments",
       "challenge": "Fromm enrolled students in person and by phone, and students outside San Francisco couldn’t attend classes.",
       "approach": "I designed the website and an 8-step online enrollment (student information, membership, classes, parking, giving, about you, review, and payment) that runs in Salesforce, and connected Stripe for payments. I manage the outside engineers and vendors who build it. We also added Zoom classes so students outside San Francisco can attend.",
-      "outcome": "Most enrollment now happens online, with in-person and phone enrollment still available. Staff manage tuition and enrollment in-house, and Salesforce dashboards track enrollments and online vs. in-person attendance. The Zoom classes also opened a B2B channel: retirement communities buy access so residents can attend from their own locations. Next: an AI chatbot to help students who get stuck, and redesigned enrollment emails."
+      "outcome": "About 70% of enrollment now happens online, with in-person and phone enrollment still available. Staff manage tuition and enrollment in-house, and Salesforce dashboards track enrollments and online vs. in-person attendance. The Zoom classes also opened a B2B channel: retirement communities buy access so residents can attend from their own locations (4 so far). Next: an AI chatbot to help students who get stuck, and redesigned enrollment emails."
     },
     {
       "title": "National press release",
@@ -771,7 +784,7 @@
         "PR & Communications"
       ],
       "year": "",
-      "summary": "A Fromm Institute survey finding that lifelong learning boosts happiness and social connection among older adults. I ran the survey and wrote the press release, which PR Newswire syndicated to news outlets across the U.S. and Europe.",
+      "summary": "A Fromm Institute survey finding that lifelong learning boosts happiness and social connection among older adults. I ran the survey and wrote the press release, which PR Newswire syndicated to 500+ news outlets across the U.S. and Europe.",
       "link": "https://www.prnewswire.com/news-releases/lifelong-learning-boosts-happiness-strengthens-social-connection-among-older-adults-fromm-institute-survey-302689785.html",
       "linkLabel": "Read the press release",
       "tags": [
@@ -780,8 +793,8 @@
         "Storytelling"
       ],
       "role": "Ran the survey and wrote the press release",
-      "caption": "Survey and press release syndicated nationally",
-      "result": "Syndicated nationally through PR Newswire",
+      "caption": "Survey and press release syndicated to 500+ outlets",
+      "result": "505 outlets · 106.7M potential reach",
       "images": [
         {
           "src": "/work/pr-newswire-survey.jpg",
@@ -799,9 +812,9 @@
         "Events"
       ],
       "year": "2026",
-      "summary": "A press release for Fromm Day in San Francisco (November 14, by mayoral proclamation) and Fromm’s 50th Anniversary gala, picked up by outlets including Yahoo Finance, AP News, KTLA, and Morningstar.",
+      "summary": "A press release for Fromm Day in San Francisco (November 14, by mayoral proclamation) and Fromm’s 50th Anniversary gala, picked up by 493 outlets, including Yahoo Finance, AP News, KTLA, and Morningstar.",
       "caption": "Picked up by Yahoo Finance, AP News, KTLA, and Morningstar",
-      "result": "AP News · Yahoo Finance · KTLA · Morningstar",
+      "result": "140.1M potential reach · AP News, Yahoo Finance",
       "role": "Coordinated the proclamation with the Mayor’s office; wrote and distributed the release",
       "images": [
         {
@@ -832,15 +845,15 @@
     },
     {
       "name": "Marketing",
-      "intro": "Campaigns tied to results: I measure what works with a new-student survey and Salesforce dashboards, and the multi-channel program I built at Fromm grew enrollment."
+      "intro": "Campaigns tied to results: the multi-channel program I built at Fromm grew enrollment 10% in 2025–2026."
     },
     {
       "name": "PR & Communications",
-      "intro": "Earned media and communication at scale: national PR Newswire releases picked up by outlets including Yahoo Finance, AP News, KTLA, and Morningstar, plus the mayoral proclamation making November 14 Fromm Day in San Francisco."
+      "intro": "Earned media and communication at scale: national PR Newswire releases with nearly 1,000 media pickups, including Yahoo Finance, AP News, KTLA, and Morningstar, plus the mayoral proclamation making November 14 Fromm Day in San Francisco."
     },
     {
       "name": "Tech & Projects",
-      "intro": "I build and run the systems behind the brand: Fromm’s Salesforce enrollment platform (most enrollment now online), Frommcast, an AI enrollment chatbot in progress, and two store build-outs from concept to opening."
+      "intro": "I build and run the systems behind the brand: Fromm’s Salesforce enrollment platform (about 70% of enrollment now online), Frommcast, an AI enrollment chatbot in progress, and two store build-outs from concept to opening."
     }
   ],
   "_reel_help": "'reel' lists the photos (file names in public/work/) that fly in the opening 3D ribbon, in order. The first 8 show on phones, all 12 on larger screens. Each opens the work piece it belongs to.",
@@ -863,12 +876,12 @@
     {
       "category": "Marketing",
       "file": "fromm-farmers-market.jpg",
-      "proof": "Farmers-market outreach that brings in new students"
+      "proof": "Enrollment up 10% in 2025–2026"
     },
     {
       "category": "PR & Communications",
       "file": "pr-newswire-fromm-day.jpg",
-      "proof": "National press: AP News, Yahoo Finance, KTLA",
+      "proof": "Releases picked up by 500+ news outlets",
       "label": "PR & Comms"
     }
   ],
@@ -1103,7 +1116,7 @@
     "GitHub",
     "Cloudflare"
   ],
-  "resume_summary": "Creative director and brand leader with 20+ years building brands end to end: identity, product, campaigns, PR, retail, and the technology behind them. At USF’s Fromm Institute, a nonprofit in higher education, I run marketing and communications, PR, creative, and technology. I also co-founded and exited two San Francisco apparel brands, FAZE Apparel (acquired, 2019) and State of Flux (exited, 2024). A hands-on designer, bilingual in English and Spanish, with USF’s Certificate in Applied Agentic AI (2026); I use AI agents and generative AI in creative, marketing, and review work.",
+  "resume_summary": "2x founder with an acquisition exit and a creative director with 20+ years building brands end to end: identity, product, campaigns, PR, retail, and the technology behind them. I co-founded two San Francisco apparel brands, FAZE Apparel (acquired, 2019) and State of Flux (exited, 2024). At USF’s Fromm Institute, I run marketing, communications, PR, and technology, and grew enrollment 10% in 2025–2026. A hands-on designer, bilingual in English and Spanish, with USF’s Certificate in Applied Agentic AI (2026); I use AI agents and generative AI in creative, marketing, and review work.",
   "partners_label": "Collaborations",
   "applied_ai": {
     "lead": "I use AI agents as a review team, then make the final calls myself.",
@@ -1163,7 +1176,25 @@
       "alt": "Herbert at the State of Flux Summer ’23 design wall, with line sheets and color swatches",
       "note": "me, State of Flux line review"
     },
-    "facts": [],
+    "facts": [
+      {
+        "num": "2x",
+        "label": "Founder · FAZE Apparel acquired in 2019",
+        "ring": true
+      },
+      {
+        "num": "+10%",
+        "label": "Enrollment growth I drove at Fromm, 2025–2026"
+      },
+      {
+        "num": "~1,000",
+        "label": "Media pickups for my national PR releases"
+      },
+      {
+        "num": "~70%",
+        "label": "Of enrollment now online, on the platform I designed"
+      }
+    ],
     "sheets": [
       {
         "work": "Fromm Institute",
@@ -1193,11 +1224,11 @@
         "callouts": [
           [
             "Marketing.",
-            "Paid ads, email, social media, print, and a farmers-market volunteer team, each measured with our new-student survey."
+            "Paid ads, email, social, print, and a farmers-market volunteer team that drove 1 in 3 new students; enrollment grew 10% in 2025–2026."
           ],
           [
             "PR.",
-            "National releases picked up by AP News, Yahoo Finance, and KTLA; the Mayor’s Fromm Day proclamation and a Certificate of Honor for Fromm."
+            "Nearly 1,000 media pickups, including AP News, Yahoo Finance, and KTLA, and a 140M+ potential audience; the Mayor’s Fromm Day proclamation and a Certificate of Honor."
           ],
           [
             "Technology.",
@@ -1205,7 +1236,7 @@
           ],
           [
             "Product.",
-            "Frommcast: a subscription streaming platform, now a free class library on YouTube."
+            "Frommcast: built from idea to 1,500+ subscribers, now 200+ free classes on YouTube."
           ]
         ],
         "side": [
@@ -1222,7 +1253,7 @@
         ],
         "card": {
           "image": "/work/fromm-catalog-cover.jpg",
-          "line": "Built marketing from zero; designed online enrollment",
+          "line": "Enrollment +10%; ~70% now enrolls online",
           "meta": "2005–now · Current"
         }
       },
@@ -1368,7 +1399,7 @@
         ],
         "card": {
           "image": "/work/faze-lightning-hoodie.jpg",
-          "line": "Wholesale, our own store, and an acquisition",
+          "line": "2x founder: built over 12 years to acquisition",
           "meta": "2007–2019 · Acquired"
         }
       }
