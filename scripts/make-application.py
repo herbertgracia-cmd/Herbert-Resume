@@ -58,7 +58,8 @@ def header(doc, headline):
     para(doc, headline, size=11.5, color=ACCENT, bold=True, after=2)
     site = L["website"].replace("https://", "")
     li = L["linkedin"].replace("https://www.", "")
-    para(doc, f"{L['email']} · Portfolio: {site} · {li} · {D['location']}", size=9.5, after=6)
+    para(doc, f"{D['location']} · {L['email']} · {li}", size=9.5)
+    para(doc, f"Portfolio: {site}", size=9.5, after=6)
 
 
 def heading(doc, text):
