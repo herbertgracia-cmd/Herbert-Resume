@@ -820,7 +820,7 @@ img, svg { display: block; }
   .facts { grid-template-columns: 9.5rem 1fr; column-gap: 12pt; }
   .hero-specialties { font-size: 8pt; }
   .hero-summary { white-space: normal; }
-  .job-body > .job-exit { margin-top: 3pt; background: none; color: #000; padding: 0; }
+  .job-body > .job-exit { margin-top: 3pt; background: none; color: #000; padding: 0; break-after: avoid; page-break-after: avoid; }
   .job-exit-note { font-size: 9.5pt; }
   .cert-card { padding: 0; background: none; color: #000; }
   .cert-kicker, .facts-more, .eyebrow, .job-points, .job-line, .screen-only { display: none !important; }

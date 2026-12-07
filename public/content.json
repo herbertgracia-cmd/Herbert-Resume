@@ -140,7 +140,7 @@
       "start": "2022",
       "end": "Present",
       "location": "San Francisco",
-      "summary": "Lead brand, creative, marketing, PR, and technology for USF’s lifelong learning institute; present our annual marketing, PR, and technology plans to the Board; direct outside engineers, vendors, and volunteers.",
+      "summary": "Lead brand, creative, marketing, PR, and technology for USF’s lifelong learning institute; present our annual plans to the Board; direct outside engineers, vendors, and volunteers.",
       "earlier_roles": [
         {
           "title": "Specialist, Instructional Technology & Media",
@@ -165,7 +165,7 @@
         "Field Marketing & B2B: Launched farmers-market outreach with a volunteer team that brought in 1 in 3 new students and grew new-student enrollment 15%; signed multiple retirement communities as B2B course buyers.",
         "Public Relations: Wrote national PR Newswire releases that earned nearly 1,000 media pickups and a 245M+ potential audience (Yahoo Finance, AP News, KTLA, Morningstar); partnered with the Mayor’s office to make November 14 Fromm Day in San Francisco, earning Fromm a Certificate of Honor.",
         "Product & Technology: Designed the website and Salesforce enrollment, with Stripe payments, and directed the outside engineers who delivered it on time and on budget, moving about 70% of enrollment online; launched Frommcast, a subscription streaming platform for lifelong learning (1,500+ subscribers), now a YouTube library of 200+ free classes.",
-        "Applied AI: Set up AI agents that critique design, check accessibility, and edit copy; use generative AI for concepting, campaigns, and research; building an AI enrollment chatbot for students."
+        "Applied AI: Set up AI agents that critique design, check accessibility, and edit copy; use generative AI for concepting and campaigns; building an AI enrollment chatbot."
       ],
       "since": "Fromm since 2005 · promoted 3 times",
       "tags": [
@@ -189,7 +189,7 @@
       "start": "2019",
       "end": "2024",
       "location": "San Francisco",
-      "summary": "Co-founded an apparel and lifestyle brand and grew it from an idea to six-figure annual sales across e-commerce, retail, pop-ups, and wholesale; built and led our team and exited after 5 years.",
+      "summary": "Co-founded an apparel and lifestyle brand and grew it from an idea to six figures in annual sales across e-commerce, retail, pop-ups, and wholesale; built and led our team and exited after 5 years.",
       "creative": [
         "Designed every product, logo, piece of artwork, and collaboration",
         "Led visual identity, creative direction, and art direction, and supported my business partner on marketing and PR",
@@ -233,7 +233,7 @@
       "start": "2007",
       "end": "2019",
       "location": "San Francisco",
-      "summary": "Co-founded FAZE and grew it from an idea to six-figure annual sales across e-commerce, our flagship store, and wholesale; built the wholesale channel from zero and sold the company, including its brand and IP, after 12 years.",
+      "summary": "Co-founded FAZE and grew it from an idea to six figures in annual sales across e-commerce, our flagship store, and wholesale; built the wholesale channel from zero and sold the company, including its brand and IP, after 12 years.",
       "creative": [
         "Led brand identity, creative direction, apparel design, and visual storytelling, and supported our seasonal marketing campaigns",
         "Developed apparel graphics, lookbooks, photography, video, wholesale presentations, retail creative, and marketing materials",
@@ -926,7 +926,6 @@
         "Go-to-market strategy",
         "Social media & paid ads",
         "Digital ads (Google, Meta, LinkedIn)",
-        "Email marketing",
         "PR & press"
       ]
     },
@@ -958,7 +957,7 @@
         "AI agents for creative workflows",
         "Generative AI",
         "AI chatbot design",
-        "Salesforce administration & CRM",
+        "Salesforce CRM",
         "Directing outside developers & vendors"
       ]
     },
@@ -1107,19 +1106,18 @@
   ],
   "specialties": "Now: leads marketing, PR, communications & technology at USF’s Fromm Institute · Co-founded and exited 2 apparel brands",
   "tools": [
-    "Adobe Creative Cloud / Creative Suite (Photoshop, Illustrator, InDesign, Premiere Pro)",
+    "Adobe Creative Cloud (Photoshop, Illustrator, InDesign, Premiere Pro)",
     "Figma",
     "Final Cut Pro",
     "Canva",
-    "Salesforce & Marketing Cloud",
-    "Mailchimp",
+    "Salesforce",
     "Google Analytics",
     "Claude",
     "ChatGPT",
     "GitHub",
     "Cloudflare"
   ],
-  "resume_summary": "Brand and marketing leader and 2x founder: 20+ years taking brands from idea to market, from identity and product to campaigns, PR, retail, and the technology behind them. I co-founded two San Francisco apparel brands, grew each to six-figure annual sales (seven-figure lifetime combined), and exited both: FAZE Apparel (acquired, 2019) and State of Flux (2024). At USF’s Fromm Institute, I grew enrollment 20% in 2025–2026. USF Certificate in Applied Agentic AI (2026).",
+  "resume_summary": "Brand and marketing leader and 2x founder: 20+ years taking brands from idea to market, from identity and product to campaigns, PR, retail, and the technology behind them. I co-founded two San Francisco apparel brands, grew each to six figures in annual sales (seven figures in lifetime sales combined), and exited both: FAZE Apparel (acquired, 2019) and State of Flux (2024). At USF’s Fromm Institute, I grew enrollment 20% in 2025–2026. USF Certificate in Applied Agentic AI (2026).",
   "partners_label": "Collaborations",
   "applied_ai": {
     "lead": "I use AI agents as a review team, then make the final calls myself.",

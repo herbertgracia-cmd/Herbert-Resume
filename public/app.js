@@ -156,10 +156,10 @@ function render(d) {
   const bare = (u) => u?.replace(/^https?:\/\/(www\.)?/, "");
   // Links stay clickable in the PDF.
   const contact = [
+    d.location && h("span", {}, d.location),
     d.links.email && h("a", { href: `mailto:${d.links.email}` }, d.links.email),
     safeUrl(d.links.website) && h("span", {}, "Portfolio: ", h("a", { href: safeUrl(d.links.website) }, bare(d.links.website))),
     safeUrl(d.links.linkedin) && h("a", { href: safeUrl(d.links.linkedin) }, bare(d.links.linkedin)),
-    d.location && h("span", {}, d.location),
   ].filter(Boolean);
   // Each dot stays with the item after it, so a line never ends with a dot.
   $("#print-contact").replaceChildren(...contact.flatMap((x, i) => (i ? [" ", h("span", { class: "nowrap" }, "·\u00a0 ", x)] : [x])));
