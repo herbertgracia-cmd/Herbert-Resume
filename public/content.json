@@ -2,7 +2,7 @@
   "_readme": "All resume text lives here. Edit this file and push to GitHub; the live site updates automatically. The page shows each job’s 'key' bullets (3 is best) and hides 'creative', 'highlights', and 'earlier_roles' behind a 'More' link. Work items with \"featured\": true show first; the rest appear under 'See all work'. An 'intro' block would turn on a welcome pop-up (removed for now). A job’s optional 'since' note (for example 'At Fromm since 2005') shows under its dates. A certificate’s 'status' (for example \"Completed\" or \"In progress, Fall 2026\") shows next to it; anything not completed is left out of the data Google reads. The page shows the short versions: each job’s 'line' and 'points' (2-3 bullets, 12 words or fewer), each work item’s 'caption' and 'tag', 'skills_short', and 'partners'. The longer 'summary', 'key', 'areas', 'tags', and full 'skills' sit behind 'More' and are used for the printed resume.",
   "_work_help": "Each item in 'work' is one card. Optional: 'image' (or 'images': a list of {\"src\", \"alt\"} for a small gallery) (a picture you put in public/work/, e.g. \"/work/poster.jpg\"), 'imageFit': \"contain\" or \"contain-light\" (show a logo or screenshot whole on a dark or white background instead of cropping it), 'video' (a YouTube or Vimeo link; YouTube also gives the card its picture), 'link' (any web page), 'role', 'collaborators', 'details'. 'category' is a list of one or more of the tabs in 'work_categories': Brand, Design, Events, Marketing, PR & Communications, Tech & Projects (a piece shows under every tab it lists). Each tab's one-line intro lives in 'work_categories'. Featured pieces can also be case studies: add 'challenge', 'approach', and 'outcome' (with 'role' as your part); the open view then shows them as sections. Optional 'result': one short line (a number or outcome) shown on the tile face.",
   "name": "Herbert Gracia",
-  "role": "2x Founder, 2 Exits · Creative Director & Brand Leader",
+  "role": "Brand & Marketing Leader · Design, Product, Growth & Sales | 2x Founder, 2 Exits",
   "location": "San Francisco, CA",
   "availability": "Open to new roles",
   "tagline": "I build brands from the first idea to the products, campaigns, and experiences people connect with.",
@@ -87,7 +87,7 @@
       "summary": "Two apparel brands co-founded, built, and exited.",
       "proof": [
         "Co-built FAZE Apparel through a full acquisition (2007–2019)",
-        "Co-founded State of Flux; sold my share to my business partner in 2024",
+        "Co-founded State of Flux; exited in 2024",
         "Grew our wholesale and retail store accounts",
         "Opened and ran our own retail stores"
       ]
@@ -140,7 +140,7 @@
       "start": "2022",
       "end": "Present",
       "location": "San Francisco",
-      "summary": "Run marketing, communications, PR, and technology for USF’s lifelong learning institute; direct vendors and volunteers.",
+      "summary": "Lead brand, creative, marketing, PR, and technology for USF’s lifelong learning institute; present our annual marketing, PR, and technology plans to the Board; direct outside engineers, vendors, and volunteers.",
       "earlier_roles": [
         {
           "title": "Specialist, Instructional Technology & Media",
@@ -159,12 +159,13 @@
         }
       ],
       "key": [
-        "Creative Direction & Brand: Set one visual identity and brand voice across catalogs, print ads, social media, the website, and events; designed the 50th Anniversary logo and campaign.",
-        "Marketing & Growth: Built Fromm’s marketing from zero into a goal-driven, multi-channel enrollment program (Google, Meta, and LinkedIn ads; social; San Francisco Chronicle and SFGATE print; field marketing); set annual enrollment goals and hit them, growing enrollment 20% in 2025–2026.",
+        "Creative Direction & Brand: Set one visual identity and brand voice across catalogs, print ads, social media, the website, and events; created the 50th Anniversary logo and campaign and carried it across the gala, print, digital, and press.",
+        "Marketing & Growth: Built Fromm’s marketing from zero into a goal-driven, multi-channel enrollment program (paid search and social, print, and field marketing); set annual enrollment goals and hit them, growing enrollment 20% in 2025–2026.",
         "Paid Media: Ran our Hearst campaign (San Francisco Chronicle and SFGATE): 2.8M impressions (111% of goal), 168% of the engagement goal, and 4x the industry benchmark for time on content; sponsored social reached 51K+ people at 4–6% click-through rates.",
-        "Field Marketing & B2B: Launched farmers-market outreach with a volunteer team that drove 1 in 3 new students and grew new students 15%; signed multiple retirement communities as B2B course buyers.",
-        "Public Relations & Earned Media: Wrote and launched national PR Newswire releases that earned nearly 1,000 media pickups and a combined potential audience of 245M+, including Yahoo Finance, AP News, KTLA, and Morningstar; led the work with the Mayor’s office that resulted in November 14 being proclaimed Fromm Day in San Francisco, and Fromm received a Certificate of Honor.",
-        "Product & Technology: Designed the website and Salesforce enrollment with Stripe, moving about 70% of enrollment online; led the engineering team that built it, on time and on budget; built Frommcast from idea to 1,500+ subscribers, now a YouTube library of 200+ free classes (700+ subscribers)."
+        "Field Marketing & B2B: Launched farmers-market outreach with a volunteer team that brought in 1 in 3 new students and grew new-student enrollment 15%; signed multiple retirement communities as B2B course buyers.",
+        "Public Relations: Wrote national PR Newswire releases that earned nearly 1,000 media pickups and a 245M+ potential audience (Yahoo Finance, AP News, KTLA, Morningstar); partnered with the Mayor’s office to make November 14 Fromm Day in San Francisco, and Fromm received a Certificate of Honor.",
+        "Product & Technology: Designed the website and Salesforce enrollment with Stripe and directed the outside engineering team that delivered it on time and on budget, moving about 70% of enrollment online; launched Frommcast, a subscription streaming platform for lifelong learning (1,500+ subscribers), now a YouTube library of 200+ free classes.",
+        "Applied AI: Set up AI agents that critique design, check accessibility, and edit copy; use generative AI for concepting, campaigns, and research; building an AI enrollment chatbot for students."
       ],
       "since": "Fromm since 2005 · promoted 3 times",
       "tags": [
@@ -187,8 +188,8 @@
       "company": "State of Flux",
       "start": "2019",
       "end": "2024",
-      "location": "SF Bay Area",
-      "summary": "Co-founded an independent San Francisco apparel and lifestyle brand and grew it from an idea to six-figure annual sales across e-commerce, retail, pop-ups, and wholesale; built and led our team, and exited after 5 years.",
+      "location": "San Francisco",
+      "summary": "Co-founded an apparel and lifestyle brand and grew it from an idea to six-figure annual sales across e-commerce, retail, pop-ups, and wholesale; built and led our team and exited after 5 years.",
       "creative": [
         "Designed every product, logo, piece of artwork, and collaboration",
         "Led visual identity, creative direction, and art direction, and supported my business partner on marketing and PR",
@@ -206,9 +207,9 @@
         "Business Exit: Exited the company in 2024."
       ],
       "key": [
-        "Product & Manufacturing: Designed every product, from custom caps, graphic hoodies, and tees to cut-and-sew pieces; led manufacturing across 3 countries (USA, China, and Mexico).",
-        "Partnerships & Events: Led 6 brand collaborations, with Pinterest, Timbuk2, SFMOMA, Harmonic Brewing, and the Outside Lands and BreakAway music festivals; ran pop-ups and trade shows in San Francisco, Las Vegas, Miami, Los Angeles, and New York.",
-        "Brand & Retail: Led brand identity, creative direction, photography, and e-commerce; designed our retail store and pop-up spaces; supported my business partner on marketing and PR."
+        "Product & Manufacturing: Designed every product, from custom caps, graphic hoodies, and tees to cut-and-sew pieces; ran manufacturing across 3 countries (USA, China, and Mexico).",
+        "Partnerships & Events: Pitched and led 6 brand collaborations, with Pinterest, Timbuk2, SFMOMA, Harmonic Brewing, and the Outside Lands and BreakAway music festivals; ran pop-ups and trade shows in San Francisco, Las Vegas, Miami, Los Angeles, and New York.",
+        "Brand & Retail: Directed brand identity, photo shoots, and e-commerce; created our retail store and pop-up spaces; supported my business partner on marketing and PR."
       ],
       "tags": [
         "Entrepreneurship",
@@ -232,7 +233,7 @@
       "start": "2007",
       "end": "2019",
       "location": "San Francisco",
-      "summary": "Co-founded FAZE and grew it from an idea to six-figure annual sales across e-commerce, our flagship store, and wholesale; built the wholesale channel from zero and sold the company after 12 years (acquired, 2019); supported my business partner on marketing.",
+      "summary": "Co-founded FAZE and grew it from an idea to six-figure annual sales across e-commerce, our flagship store, and wholesale; built the wholesale channel from zero and sold the company, including its brand and IP, after 12 years.",
       "creative": [
         "Led brand identity, creative direction, apparel design, and visual storytelling, and supported our seasonal marketing campaigns",
         "Developed apparel graphics, lookbooks, photography, video, wholesale presentations, retail creative, and marketing materials",
@@ -249,10 +250,10 @@
         "Business Exit: Completed the sale of the entire business and its intellectual property to a privately held company."
       ],
       "key": [
-        "Design & Art Direction: Designed every product, including a collab with Big Boi of Outkast, and art-directed graphics, lookbooks, photography, and video.",
-        "Manufacturing: Led sourcing and manufacturing across 3 countries (USA, China, and Mexico), traveling to each factory to hold quality and deadlines.",
-        "Retail & Wholesale: Grew our wholesale distribution to retail stores; designed, built out, and opened our branded store.",
-        "Trade Shows & Events: Designed booths and led trade shows in 4 markets: Las Vegas, Miami, Los Angeles, and New York; ran pop-ups and block parties with City of San Francisco permits."
+        "Design & Art Direction: Designed every product, including a collab with Big Boi of Outkast, and art-directed graphics, lookbooks, photo shoots, and video.",
+        "Manufacturing: Sourced and manufactured across 3 countries (USA, China, and Mexico), traveling to each factory to hold quality and deadlines.",
+        "Retail: Designed and led the build-out of our flagship store from concept through opening, coordinating architects, contractors, fabricators, and vendors.",
+        "Trade Shows & Events: Created booths and ran trade shows in 4 markets: Las Vegas, Miami, Los Angeles, and New York; produced pop-ups and block parties with City of San Francisco permits."
       ],
       "tags": [
         "Entrepreneurship",
@@ -1056,8 +1057,9 @@
         "Print & Editorial",
         "Merch & Product",
         "Web & Digital",
-        "Retail & Event Spaces",
-        "Photography & Video"
+        "Spatial & Retail Design",
+        "Photography & Video",
+        "Brand Environments"
       ]
     },
     {
@@ -1067,7 +1069,8 @@
         "Visual Storytelling",
         "Campaign Development",
         "Public Relations (PR)",
-        "Experiential Marketing"
+        "Experiential Marketing",
+        "Event Design & Production"
       ]
     },
     {
@@ -1086,7 +1089,6 @@
         "Integrated Marketing",
         "Digital Marketing",
         "Paid Media (Google, Meta, LinkedIn)",
-        "Email Marketing",
         "Enrollment Marketing",
         "Go-to-Market Strategy",
         "Budget & Vendor Management"
@@ -1098,7 +1100,7 @@
         "Agentic AI",
         "Generative AI",
         "AI Creative Workflows",
-        "Salesforce Admin",
+        "Salesforce CRM",
         "Directing Developers"
       ]
     }
@@ -1117,7 +1119,7 @@
     "GitHub",
     "Cloudflare"
   ],
-  "resume_summary": "Creative director, brand leader, and 2x founder with 2 exits, with 20+ years building brands end to end, from identity and product to campaigns, PR, retail, and technology. I co-founded two San Francisco apparel brands and grew each from an idea to six-figure annual sales (seven-figure lifetime sales combined); FAZE Apparel was acquired in 2019, and I exited State of Flux in 2024. At USF’s Fromm Institute, I run marketing, communications, PR, and technology, and grew enrollment 20% in 2025–2026. USF Certificate in Applied Agentic AI (2026); I use AI agents in creative and marketing work.",
+  "resume_summary": "Brand and marketing leader and 2x founder: 20+ years taking brands from idea to market, from identity and product to campaigns, PR, retail, and the technology behind them. I co-founded two San Francisco apparel brands, grew each from an idea to six-figure annual sales (seven-figure lifetime combined), and exited both: FAZE Apparel (acquired, 2019) and State of Flux (2024). At USF’s Fromm Institute, I grew enrollment 20% in 2025–2026. USF Certificate in Applied Agentic AI (2026).",
   "partners_label": "Collaborations",
   "applied_ai": {
     "lead": "I use AI agents as a review team, then make the final calls myself.",
@@ -1152,10 +1154,10 @@
     ]
   },
   "meta_description": "Brand & creative leader in San Francisco: creative direction, marketing, PR & communications at USF’s Fromm Institute; co-founded and exited 2 apparel brands.",
-  "seo_title": "Herbert Gracia — 2x Founder & Creative Director · San Francisco",
+  "seo_title": "Herbert Gracia — Brand & Marketing Leader · 2x Founder · San Francisco",
   "sketchbook": {
     "eyebrow": "20+ years · San Francisco Bay Area or remote",
-    "titles": "2x Founder, 2 Exits · Creative Director · Brand Leader",
+    "titles": "Brand & Marketing Leader · Design, Product, Growth & Sales · 2x Founder, 2 Exits",
     "now": "Assistant Director, Technology, Marketing & Creative at USF’s Fromm Institute, where I lead marketing, PR, communications, and technology. Before that, I co-founded two San Francisco apparel brands and exited both.",
     "strip": {
       "now": "Fromm · USF",
