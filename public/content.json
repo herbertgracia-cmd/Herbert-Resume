@@ -159,8 +159,8 @@
         }
       ],
       "key": [
-        "Creative Direction & Brand: Set one visual identity and brand voice across catalogs, print ads, email, social media, the website, and events; designed the 50th Anniversary logo and campaign.",
-        "Marketing & Growth: Built Fromm’s marketing from zero into a goal-driven, multi-channel enrollment program (Google, Meta, and LinkedIn ads; email; social; San Francisco Chronicle and SFGATE print; field marketing); set annual enrollment goals and hit them, growing enrollment 20% in 2025–2026.",
+        "Creative Direction & Brand: Set one visual identity and brand voice across catalogs, print ads, social media, the website, and events; designed the 50th Anniversary logo and campaign.",
+        "Marketing & Growth: Built Fromm’s marketing from zero into a goal-driven, multi-channel enrollment program (Google, Meta, and LinkedIn ads; social; San Francisco Chronicle and SFGATE print; field marketing); set annual enrollment goals and hit them, growing enrollment 20% in 2025–2026.",
         "Paid Media: Ran our Hearst campaign (San Francisco Chronicle and SFGATE): 2.8M impressions (111% of goal), 168% of the engagement goal, and 4x the industry benchmark for time on content; sponsored social reached 51K+ people at 4–6% click-through rates.",
         "Field Marketing & B2B: Launched farmers-market outreach with a volunteer team that drove 1 in 3 new students and grew new students 15%; signed multiple retirement communities as B2B course buyers.",
         "Public Relations & Earned Media: Wrote and launched national PR Newswire releases that earned nearly 1,000 media pickups and a combined potential audience of 245M+, including Yahoo Finance, AP News, KTLA, and Morningstar; led the work with the Mayor’s office that resulted in November 14 being proclaimed Fromm Day in San Francisco, and Fromm received a Certificate of Honor.",
@@ -285,7 +285,7 @@
         "name": "Brand, Design & Events",
         "line": "One look and voice across every channel, and the moments people show up for.",
         "points": [
-          "Brand strategy and creative direction: one visual identity and voice across catalogs, print ads, email, social, the website, and events",
+          "Brand strategy and creative direction: one visual identity and voice across catalogs, print ads, social, the website, and events",
           "50th Anniversary campaign (1976–2026): designed the logo and campaign and carried it across the gala, print, digital, and press",
           "Government and stakeholder relations: coordinated with the City and the Mayor of San Francisco’s office on the proclamation making November 14 “Fromm Day” in San Francisco, and managed everything the Mayor’s team needed at the gala"
         ],
@@ -298,9 +298,9 @@
         "name": "Marketing, Growth & B2B Sales",
         "line": "Built Fromm’s marketing from zero.",
         "points": [
-          "Go-to-market: a multi-channel acquisition program (Google, Meta, and LinkedIn ads; email; social) that grew enrollment 20% in 2025–2026",
+          "Go-to-market: a multi-channel acquisition program (Google, Meta, and LinkedIn ads; social; print) that grew enrollment 20% in 2025–2026",
           "Field marketing: research showed our community responds to in-person outreach, so I built and lead a volunteer team at San Francisco farmers markets (Clement Street, then the Ferry Building and Fort Mason). Our new-student survey showed 29 of Fall 2026’s 80+ new students, more than 1 in 3, found us there",
-          "B2B sales and partnerships: work with 5+ retirement communities, and 4 now buy Fromm courses so residents can attend from their own locations, with a marketing plan I built to add more",
+          "B2B sales and partnerships: signed multiple retirement communities that now buy Fromm courses so residents can attend from their own locations, with a marketing plan I built to add more",
           "Media buying: the Hearst Media account (San Francisco Chronicle, SFGATE) and paid social"
         ],
         "work": [
@@ -328,7 +328,7 @@
           "Platforms: designed the Fromm website and its online enrollment in Salesforce, with Stripe payments, replacing in-person enrollment; about 70% of enrollment now happens online, and Zoom classes let students outside San Francisco attend",
           "Product development, idea to market: built Frommcast, a subscription streaming platform for lifelong learning, to 1,500+ subscribers, then moved it to YouTube (200+ free classes, 700+ subscribers)",
           "Budget and vendor management: the technology budget, on budget every year",
-          "Next: an AI chatbot to help students who get stuck in enrollment, and redesigned enrollment emails",
+          "Next: an AI chatbot to help students who get stuck in enrollment",
           "Applied AI: Certificate in Applied Agentic AI (2026)"
         ],
         "work": [
@@ -703,9 +703,9 @@
         "Marketing"
       ],
       "year": "2025–Present",
-      "summary": "A B2B program that brings Fromm’s courses to retirement communities, so residents can attend classes from their own locations. I work with 5+ communities; 4 now buy courses, and I built the marketing plan to keep adding more.",
+      "summary": "A B2B program that brings Fromm’s courses to retirement communities, so residents can attend classes from their own locations. Multiple communities now buy courses, and I built the marketing plan to keep adding more.",
       "caption": "Fromm courses sold to retirement communities, streamed to residents",
-      "result": "4 communities signed",
+      "result": "Multiple communities signed",
       "role": "Built the offer and the marketing plan; sell to and manage the partner communities"
     },
     {
@@ -777,7 +777,7 @@
       "role": "Designed the site and the enrollment flow; manage the outside engineers and vendors; connected the payments",
       "challenge": "Fromm enrolled students in person and by phone, and students outside San Francisco couldn’t attend classes.",
       "approach": "I designed the website and an 8-step online enrollment (student information, membership, classes, parking, giving, about you, review, and payment) that runs in Salesforce, and connected Stripe for payments. I manage the outside engineers and vendors who build it. We also added Zoom classes so students outside San Francisco can attend.",
-      "outcome": "About 70% of enrollment now happens online, with in-person and phone enrollment still available. Staff manage tuition and enrollment in-house, and Salesforce dashboards track enrollments and online vs. in-person attendance. The Zoom classes also opened a B2B channel: retirement communities buy access so residents can attend from their own locations (4 so far). Next: an AI chatbot to help students who get stuck, and redesigned enrollment emails."
+      "outcome": "About 70% of enrollment now happens online, with in-person and phone enrollment still available. Staff manage tuition and enrollment in-house, and Salesforce dashboards track enrollments and online vs. in-person attendance. The Zoom classes also opened a B2B channel: retirement communities buy access so residents can attend from their own locations. Next: an AI chatbot to help students who get stuck."
     },
     {
       "title": "National press release",
@@ -1225,7 +1225,7 @@
         "callouts": [
           [
             "Marketing.",
-            "Goal-driven paid, email, social, print, and field marketing: enrollment grew 20% in 2025–2026, and our farmers-market team drove 1 in 3 new students."
+            "Goal-driven paid, social, print, and field marketing: enrollment grew 20% in 2025–2026, and our farmers-market team drove 1 in 3 new students."
           ],
           [
             "PR.",
