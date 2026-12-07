@@ -21,6 +21,8 @@ ACCENT = RGBColor(0xB9, 0x3D, 0x12)
 
 def base_doc():
     doc = Document()
+    doc.core_properties.author = D["name"]
+    doc.core_properties.title = f"{D['name']} — Resume"
     for s in doc.sections:
         s.top_margin = s.bottom_margin = Inches(0.6)
         s.left_margin = s.right_margin = Inches(0.7)
@@ -33,10 +35,14 @@ def base_doc():
     return doc
 
 
+def curly(s):
+    return s.replace("'", "\u2019") if isinstance(s, str) else s
+
+
 def para(doc, text="", size=None, bold=False, color=None, after=0, before=0, align=None, italic=False):
     p = doc.add_paragraph()
     if text:
-        r = p.add_run(text)
+        r = p.add_run(curly(text))
         r.bold, r.italic = bold, italic
         if size: r.font.size = Pt(size)
         if color: r.font.color.rgb = color
@@ -52,7 +58,7 @@ def header(doc, headline):
     para(doc, headline, size=11.5, color=ACCENT, bold=True, after=2)
     site = L["website"].replace("https://", "")
     li = L["linkedin"].replace("https://www.", "")
-    para(doc, f"{L['email']} · {site} · {li} · {D['location']}", size=9.5, after=6)
+    para(doc, f"{L['email']} · Portfolio: {site} · {li} · {D['location']}", size=9.5, after=6)
 
 
 def heading(doc, text):
@@ -88,9 +94,9 @@ def resume(out, tag, headline, summary, grad=None):
     heading(doc, "Experience")
     for i, e in enumerate(D["experience"]):
         p = para(doc, before=4 if i else 0)
-        p.add_run(f"{e['role']} · {e['company']}").bold = True
-        status = f" · {e['exit']}" if e.get("exit") else ""
-        para(doc, f"{e['start']}–{e['end']} · {e['location']}{status}", size=9.5, italic=True, after=1)
+        p.add_run(e['role']).bold = True
+        para(doc, e['company'], bold=True, size=10)
+        para(doc, f"{e['start']}–{e['end']} · {e['location']}", size=9.5, italic=True, after=1)
         para(doc, e["summary"], after=1.5)
         for k in e.get("key", []):
             bullet(doc, k)

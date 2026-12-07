@@ -157,7 +157,7 @@ function render(d) {
   // Links stay clickable in the PDF.
   const contact = [
     d.links.email && h("a", { href: `mailto:${d.links.email}` }, d.links.email),
-    safeUrl(d.links.website) && h("a", { href: safeUrl(d.links.website) }, bare(d.links.website)),
+    safeUrl(d.links.website) && h("span", {}, "Portfolio: ", h("a", { href: safeUrl(d.links.website) }, bare(d.links.website))),
     safeUrl(d.links.linkedin) && h("a", { href: safeUrl(d.links.linkedin) }, bare(d.links.linkedin)),
     d.location && h("span", {}, d.location),
   ].filter(Boolean);
