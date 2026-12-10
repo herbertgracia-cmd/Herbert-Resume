@@ -45,7 +45,7 @@ I'm a brand and creative leader who builds things, from brands and products to r
 - Share private details about employers, partners, or the FAZE buyer.
 - Say he "led" marketing at FAZE Apparel or State of Flux.
 
-## Title (Herbert, Dec 7): "Brand & Marketing Leader · Design, Product, Growth & Sales | 2x Founder, 2 Exits"
+## Title (Herbert, Dec 10): "Creative & Brand Strategy Leader | 2x Founder, 2 Exits". Numbers added Dec 10: team of 20+ a year, $300K+ annual budget, revenue +7% (2025–2026). The site PDF is the one-column resume built by scripts/make-application.py (ats-general), not make-resume-pdf.mjs.
 
 ## Numbers rule (Herbert, Dec 7)
 Use these, and only these: 2x founder, 2 exits (FAZE acquired 2019; State of Flux exited 2024, a private sale, so never say buyout or name the buyer); each brand grew from an idea to six-figure annual sales, seven-figure lifetime sales combined; Fromm enrollment +20% (2025–2026); 1 in 3 new students from farmers markets; new students +15%; nearly 1,000 media pickups, 245M+ combined potential audience; Hearst campaign 2.8M impressions (111% of goal), 168% of engagement goal, 4x benchmark time on content; sponsored social 51K+ reach, 4–6% CTR; ~70% enrollment online; Frommcast 1,500+ subscribers; 200+ free classes, 700+ YouTube subscribers; promoted 3 times; 6 brand collaborations; 3 countries; 4 cities. Never: team size, budgets, student counts, retail-account counts, number of releases, number of engineers.

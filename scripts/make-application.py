@@ -11,12 +11,16 @@ PDFs are made with LibreOffice (soffice). Single column, plain "• " bullets, s
 import argparse, json, os, re, subprocess, sys
 from docx import Document
 from docx.shared import Pt, Inches, RGBColor
-from docx.enum.text import WD_ALIGN_PARAGRAPH
+from docx.enum.text import WD_ALIGN_PARAGRAPH, WD_TAB_ALIGNMENT
+from docx.oxml import OxmlElement
+from docx.oxml.ns import qn
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 D = json.load(open(os.path.join(ROOT, "public", "content.json")))
 INK = RGBColor(0x1A, 0x1A, 0x1A)
 ACCENT = RGBColor(0xB9, 0x3D, 0x12)
+GRAY = RGBColor(0x55, 0x55, 0x55)
+RIGHT = Inches(7.1)  # text width: 8.5in page minus 0.7in margins
 
 
 def base_doc():
@@ -63,7 +67,23 @@ def header(doc, headline):
 
 
 def heading(doc, text):
-    p = para(doc, text.upper(), size=10.5, bold=True, color=ACCENT, before=8, after=2)
+    p = para(doc, text.upper(), size=10.5, bold=True, color=ACCENT, before=9, after=4)
+    pPr = p._p.get_or_add_pPr()
+    bdr = OxmlElement("w:pBdr")
+    bottom = OxmlElement("w:bottom")
+    for k, v in (("w:val", "single"), ("w:sz", "6"), ("w:space", "2"), ("w:color", "E8B49A")):
+        bottom.set(qn(k), v)
+    bdr.append(bottom)
+    pPr.append(bdr)
+    return p
+
+
+def split_line(doc, left, right, bold=True, size=10.5, before=0, after=0):
+    """Left text, then the right text aligned to the right margin (dates, places)."""
+    p = para(doc, before=before, after=after)
+    p.paragraph_format.tab_stops.add_tab_stop(RIGHT, WD_TAB_ALIGNMENT.RIGHT)
+    r = p.add_run(curly(left)); r.bold = bold; r.font.size = Pt(size)
+    r = p.add_run("\t" + curly(right)); r.italic = True; r.font.size = Pt(9.5); r.font.color.rgb = GRAY
     return p
 
 
@@ -94,23 +114,28 @@ def resume(out, tag, headline, summary, grad=None):
     para(doc, summary, after=2)
     heading(doc, "Experience")
     for i, e in enumerate(D["experience"]):
-        p = para(doc, before=4 if i else 0)
-        p.add_run(e['role']).bold = True
-        para(doc, e['company'], bold=True, size=10)
-        para(doc, f"{e['start']}–{e['end']} · {e['location']}", size=9.5, italic=True, after=1)
+        split_line(doc, e["role"], f"{e['start']}–{e['end']}", before=6 if i else 0)
+        split_line(doc, e["company"], e["location"], bold=False, size=10.5, after=1)
         para(doc, e["summary"], after=1.5)
         for k in e.get("key", []):
             bullet(doc, k)
         if e.get("earlier_roles"):
-            para(doc, "Earlier roles at Fromm (since 2005):", bold=True, before=2, size=10)
-            for r in e["earlier_roles"]:
-                bullet(doc, f"{r['title']}, {r['years']}")
+            p = para(doc, before=2)
+            p.add_run("Earlier roles at Fromm (since 2005): ").bold = True
+            p.add_run(" · ".join(f"{r['title']}, {r['years']}" for r in e["earlier_roles"]))
     heading(doc, "Certifications")
-    for c in D["certifications"]:
-        bullet(doc, f"{c['name']}, {c['issuer']}, {c['year']}")
+    certs = D["certifications"]
+    issuer = certs[0]["issuer"]
+    names = " and ".join(c["name"] for c in certs)
+    split_line(doc, f"{names}, {issuer}", certs[0]["year"], bold=False)
     heading(doc, "Education")
     ed = D["education"][0]
-    para(doc, f"{ed['degree']}, {ed['school']}, {grad or ed['year']}")
+    deg, _, minor = ed["degree"].partition(";")
+    p = para(doc)
+    p.paragraph_format.tab_stops.add_tab_stop(RIGHT, WD_TAB_ALIGNMENT.RIGHT)
+    p.add_run(curly(deg)).bold = True
+    p.add_run(curly((";" + minor if minor else "") + f", {ed['school']}"))
+    r = p.add_run("\t" + str(grad or ed["year"])); r.italic = True; r.font.size = Pt(9.5); r.font.color.rgb = GRAY
     heading(doc, "Skills")
     for g in D["skills_short"]:
         p = para(doc, after=1)
