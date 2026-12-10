@@ -22,8 +22,8 @@
       "label": "Enrollment growth at Fromm, 2025–2026"
     },
     {
-      "value": "~1,000",
-      "label": "Media pickups for my PR releases"
+      "value": "+15%",
+      "label": "Revenue growth at Fromm, 2025–2026"
     }
   ],
   "about": [
@@ -140,7 +140,7 @@
       "start": "2022",
       "end": "Present",
       "location": "San Francisco",
-      "summary": "Lead brand, creative, marketing, PR, and technology for USF’s lifelong learning institute; present our annual plans to the Board; direct outside engineers, vendors, and volunteers.",
+      "summary": "Lead brand, creative, marketing, PR, and technology for USF’s lifelong learning institute, with 20+ staff, outside engineers, vendors, and volunteers a year and a $300K+ annual budget; present our annual plans to the Board.",
       "earlier_roles": [
         {
           "title": "Specialist, Instructional Technology & Media",
@@ -160,7 +160,7 @@
       ],
       "key": [
         "Creative Direction & Brand: Set one visual identity and brand voice across catalogs, print ads, social media, the website, and events; created the 50th Anniversary logo and campaign and carried it across the gala, print, digital, and press; designed custom pins, gifts, and merchandise for the Board and special groups.",
-        "Marketing & Growth: Built Fromm’s marketing from zero into a goal-driven, multi-channel enrollment program (paid search and social, print, and field marketing); set and hit annual goals, growing enrollment 20% in 2025–2026.",
+        "Marketing & Growth: Built Fromm’s marketing from zero into a goal-driven, multi-channel enrollment program (paid search and social, print, and field marketing); set and hit annual goals, growing enrollment 20% and revenue 15% in 2025–2026.",
         "Paid Media: Ran our Hearst campaign (San Francisco Chronicle and SFGATE): 2.8M impressions (111% of goal), 168% of the engagement goal, and 4x the industry benchmark for time on content; sponsored social reached 51K+ people at 4–6% click-through rates.",
         "Field Marketing & B2B: Launched farmers-market outreach with a volunteer team that brought in 1 in 3 new students and grew new-student enrollment 15%; signed multiple retirement communities as B2B course buyers.",
         "Public Relations: Wrote national PR Newswire releases that earned nearly 1,000 media pickups and a 245M+ potential audience (Yahoo Finance, AP News, KTLA, Morningstar); partnered with the Mayor’s office to make November 14 Fromm Day in San Francisco, earning Fromm a Certificate of Honor.",
@@ -1116,7 +1116,7 @@
     "GitHub",
     "Cloudflare"
   ],
-  "resume_summary": "Brand and marketing leader and 2x founder: 20+ years taking brands from idea to market, from identity and product to campaigns, PR, retail, and the technology behind them. I co-founded two San Francisco apparel brands, grew each to six figures in annual sales (seven figures in lifetime sales combined), and exited both: FAZE Apparel (acquired, 2019) and State of Flux (2024). At USF’s Fromm Institute, I grew enrollment 20% in 2025–2026. USF Certificate in Applied Agentic AI (2026).",
+  "resume_summary": "Brand and marketing leader and 2x founder: 20+ years taking brands from idea to market, from identity and product to campaigns, PR, retail, and the technology behind them. I co-founded two San Francisco apparel brands, grew each to six figures in annual sales (seven figures in lifetime sales combined), and exited both: FAZE Apparel (acquired, 2019) and State of Flux (2024). At USF’s Fromm Institute, I lead 20+ people and a $300K+ annual budget, and grew enrollment 20% and revenue 15% in 2025–2026. USF Certificate in Applied Agentic AI (2026).",
   "partners_label": "Collaborations",
   "applied_ai": {
     "lead": "I use AI agents as a review team, then make the final calls myself.",
@@ -1191,8 +1191,8 @@
         "label": "Enrollment growth I drove at Fromm, 2025–2026"
       },
       {
-        "num": "~1,000",
-        "label": "Media pickups for my national PR releases"
+        "num": "+15%",
+        "label": "Revenue growth at Fromm, 2025–2026"
       }
     ],
     "sheets": [
@@ -1224,7 +1224,7 @@
         "callouts": [
           [
             "Marketing.",
-            "Goal-driven paid, social, print, and field marketing: enrollment grew 20% in 2025–2026, and our farmers-market team drove 1 in 3 new students."
+            "Goal-driven paid, social, print, and field marketing: enrollment grew 20% and revenue 15% in 2025–2026, and our farmers-market team drove 1 in 3 new students."
           ],
           [
             "PR.",
@@ -1253,7 +1253,7 @@
         ],
         "card": {
           "image": "/work/fromm-catalog-cover.jpg",
-          "line": "Enrollment +20%; ~1,000 media pickups",
+          "line": "Enrollment +20%, revenue +15%",
           "meta": "2005–now · Current"
         }
       },
